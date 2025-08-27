@@ -1,0 +1,13 @@
+6. 示例：
+   简单示例：
+   - 输入：{"textId":"123456","text":"众巢股份正式启动上市"}
+     输出：{"textId":"123456","eventTags":[{"eventType":"上市","eventCompany":"众巢股份"}]}
+   
+   复杂示例：
+   - 输入：{"textId":"C001","text":"在中国银保监会的指导下，中国人寿收购了陷入财务困境的安邦保险，同时承担了其9000亿元的债务，此举被视为金融稳定的关键举措。"}
+     输出：{"textId":"C001","eventTags":[{"eventType":"收购","eventCompany":"中国人寿"},{"eventType":"资金紧张","eventCompany":"安邦保险"},{"eventType":"债务重组","eventCompany":"中国人寿"}]}
+     
+   错误示例：
+   - 输入：{"textId":"123457","text":"公司将履行连带担保责任，协助解决债务问题。"}
+     错误输出：{"textId":"123457","eventTags":[{"eventType":"连带担保责任","eventCompany":"公司"}]}
+     错误原因："连带担保责任"不在提供的173个eventType之中，它被截断了，应该返回"履行连带担保责任"。

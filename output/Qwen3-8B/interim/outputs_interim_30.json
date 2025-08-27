@@ -1,0 +1,314 @@
+[
+  {
+    "textId": "93cd693f74fe0bd95af7664fa22ed8b3",
+    "eventTags": [
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "南航"
+      },
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "美国航空"
+      }
+    ]
+  },
+  {
+    "textId": "1cf45117096d35a3045581120e7f6c82",
+    "eventTags": [
+      {
+        "eventType": "经营亏损",
+        "eventCompany": "鸿星尔克"
+      }
+    ]
+  },
+  {
+    "textId": "239d28c1fe6e2b595e5299e31a5a30e1",
+    "eventTags": [
+      {
+        "eventType": "发行债券",
+        "eventCompany": "游族网络"
+      }
+    ]
+  },
+  {
+    "textId": "b938ed2af2e6e08b69966a6fb359ec78",
+    "eventTags": [
+      {
+        "eventType": "高层变更",
+        "eventCompany": "厦门紫光学大股份有限公司"
+      }
+    ]
+  },
+  {
+    "textId": "2904df50e19f5fa47c475865f7ea5751",
+    "eventTags": [
+      {
+        "eventType": "收购",
+        "eventCompany": "田中精机"
+      },
+      {
+        "eventType": "股票转让-股权转让",
+        "eventCompany": "田中精机"
+      }
+    ]
+  },
+  {
+    "textId": "022560016bcd6b58677947d6e8ad88c5",
+    "eventTags": []
+  },
+  {
+    "textId": "51ed9ea027e2f1a59fa1f910f81999df",
+    "eventTags": [
+      {
+        "eventType": "实际控制人涉嫌违法",
+        "eventCompany": "滴滴"
+      }
+    ]
+  },
+  {
+    "textId": "3de45ab1404cf098be31ee46490dccf8",
+    "eventTags": [
+      {
+        "eventType": "高层变更",
+        "eventCompany": "中投公司"
+      }
+    ]
+  },
+  {
+    "textId": "58558329c5aae27486ff3ecadb8c0007",
+    "eventTags": [
+      {
+        "eventType": "促销活动",
+        "eventCompany": "沃尔沃"
+      }
+    ]
+  },
+  {
+    "textId": "e37b56e981f72b77b4749480846f0dd9",
+    "eventTags": [
+      {
+        "eventType": "公司退市",
+        "eventCompany": "长生生物"
+      },
+      {
+        "eventType": "债务违约",
+        "eventCompany": "浦发万用金"
+      }
+    ]
+  },
+  {
+    "textId": "7e8018d764e80aaede601e3de14dcc16",
+    "eventTags": [
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "忠旺"
+      },
+      {
+        "eventType": "进入新市场",
+        "eventCompany": "通用汽车"
+      }
+    ]
+  },
+  {
+    "textId": "d8e74537e89e4c27779623f103a7cada",
+    "eventTags": [
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "蚂蚁公司"
+      },
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "华宇软件"
+      }
+    ]
+  },
+  {
+    "textId": "8e9f4f088b5c17c7a0918dc2a6337cd2",
+    "eventTags": [
+      {
+        "eventType": "债务违约",
+        "eventCompany": "*ST康得"
+      },
+      {
+        "eventType": "债务违约",
+        "eventCompany": "中州国际"
+      }
+    ]
+  },
+  {
+    "textId": "007d9ef65aa09aedbbaf12f65def894b",
+    "eventTags": [
+      {
+        "eventType": "罚款",
+        "eventCompany": "谷歌"
+      },
+      {
+        "eventType": "罚款",
+        "eventCompany": "脸书"
+      }
+    ]
+  },
+  {
+    "textId": "53653e5dfc113bede75e517429d010af",
+    "eventTags": [
+      {
+        "eventType": "发布新产品/功能/服务",
+        "eventCompany": "惠普"
+      }
+    ]
+  },
+  {
+    "textId": "bdb026708edc2567720291245b6e5633",
+    "eventTags": []
+  },
+  {
+    "textId": "7052741ffb156e0642a3ce47a31b93a5",
+    "eventTags": [
+      {
+        "eventType": "促销活动",
+        "eventCompany": "奕丰金融"
+      },
+      {
+        "eventType": "产品违约/不足额兑付",
+        "eventCompany": "易开出行"
+      },
+      {
+        "eventType": "欺诈",
+        "eventCompany": "易开出行"
+      }
+    ]
+  },
+  {
+    "textId": "cb9bb26f9eac542d13eb748aad4ece2b",
+    "eventTags": [
+      {
+        "eventType": "企业被问询约谈审查",
+        "eventCompany": "京投发展"
+      },
+      {
+        "eventType": "业务/资产重组",
+        "eventCompany": "京投发展"
+      }
+    ]
+  },
+  {
+    "textId": "e3ac8a0c57cbee1a63fe5dc2ff9244cc",
+    "eventTags": [
+      {
+        "eventType": "交易异常",
+        "eventCompany": "南宁八菱科技股份有限公司"
+      }
+    ]
+  },
+  {
+    "textId": "e84ed59661f516aa42621346f2df4b38",
+    "eventTags": [
+      {
+        "eventType": "高层变更",
+        "eventCompany": "伯特利"
+      },
+      {
+        "eventType": "高层变更",
+        "eventCompany": "易点科技"
+      }
+    ]
+  },
+  {
+    "textId": "e7ba7f61aa4272ed6d381ba7f63cc191",
+    "eventTags": [
+      {
+        "eventType": "收购",
+        "eventCompany": "唯品会"
+      }
+    ]
+  },
+  {
+    "textId": "8df998d34ee62865556603f0fe157ddd",
+    "eventTags": [
+      {
+        "eventType": "合资",
+        "eventCompany": "瑞典斯堪的亚公共保险有限公司"
+      },
+      {
+        "eventType": "合资",
+        "eventCompany": "北京市国有资产经营有限责任公司"
+      }
+    ]
+  },
+  {
+    "textId": "36c37dcf79c0d66ee2dfd1ff0e5a3fb8",
+    "eventTags": [
+      {
+        "eventType": "业务/资产重组",
+        "eventCompany": "国泰集团"
+      }
+    ]
+  },
+  {
+    "textId": "a95e26558e364e986acc19c829e5cc91",
+    "eventTags": [
+      {
+        "eventType": "进入新市场",
+        "eventCompany": "华远地产"
+      }
+    ]
+  },
+  {
+    "textId": "9b996021f6444a648a566e31e54d46c6",
+    "eventTags": [
+      {
+        "eventType": "公布评级结果",
+        "eventCompany": "国盛证券"
+      }
+    ]
+  },
+  {
+    "textId": "5f3da9b8d758a8fd530829894140b185",
+    "eventTags": [
+      {
+        "eventType": "高层变更",
+        "eventCompany": "合筑设计"
+      }
+    ]
+  },
+  {
+    "textId": "76f31368637c41606dacd700c79ec901",
+    "eventTags": [
+      {
+        "eventType": "公司停牌",
+        "eventCompany": "河北衡水老白干酒业股份有限公司"
+      },
+      {
+        "eventType": "收购",
+        "eventCompany": "河北衡水老白干酒业股份有限公司"
+      }
+    ]
+  },
+  {
+    "textId": "00a46b2d03f1e7add505e1a9548784e3",
+    "eventTags": [
+      {
+        "eventType": "监管入驻",
+        "eventCompany": "海盛制药"
+      }
+    ]
+  },
+  {
+    "textId": "6153e6cfb0a96f3446dca7c66bd24dcc",
+    "eventTags": [
+      {
+        "eventType": "公司权益分派",
+        "eventCompany": "恒源食品"
+      }
+    ]
+  },
+  {
+    "textId": "88454ba832d9fa8fcdc630e271ebdb60",
+    "eventTags": [
+      {
+        "eventType": "在当地撤资",
+        "eventCompany": "英国石油公司"
+      }
+    ]
+  }
+]

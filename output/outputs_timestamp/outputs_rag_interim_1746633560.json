@@ -1,0 +1,633 @@
+[
+  {
+    "textId": "93cd693f74fe0bd95af7664fa22ed8b3",
+    "eventTags": [
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "南航"
+      },
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "美国航空"
+      }
+    ]
+  },
+  {
+    "textId": "1cf45117096d35a3045581120e7f6c82",
+    "eventTags": [
+      {
+        "eventType": "经营亏损",
+        "eventCompany": "鸿星尔克"
+      }
+    ]
+  },
+  {
+    "textId": "239d28c1fe6e2b595e5299e31a5a30e1",
+    "eventTags": [
+      {
+        "eventType": "发行债券",
+        "eventCompany": "游族网络"
+      }
+    ]
+  },
+  {
+    "textId": "b938ed2af2e6e08b69966a6fb359ec78",
+    "eventTags": [
+      {
+        "eventType": "高层变更",
+        "eventCompany": "厦门紫光学大股份有限公司"
+      }
+    ]
+  },
+  {
+    "textId": "2904df50e19f5fa47c475865f7ea5751",
+    "eventTags": [
+      {
+        "eventType": "收购",
+        "eventCompany": "田中精机"
+      },
+      {
+        "eventType": "收购",
+        "eventCompany": "深圳市远洋翔瑞机械有限公司"
+      }
+    ]
+  },
+  {
+    "textId": "022560016bcd6b58677947d6e8ad88c5",
+    "eventTags": [
+      {
+        "eventType": "促销活动",
+        "eventCompany": "福特新全顺"
+      }
+    ]
+  },
+  {
+    "textId": "51ed9ea027e2f1a59fa1f910f81999df",
+    "eventTags": []
+  },
+  {
+    "textId": "3de45ab1404cf098be31ee46490dccf8",
+    "eventTags": [
+      {
+        "eventType": "高层变更",
+        "eventCompany": "中投公司"
+      },
+      {
+        "eventType": "高层变更",
+        "eventCompany": "交行"
+      }
+    ]
+  },
+  {
+    "textId": "58558329c5aae27486ff3ecadb8c0007",
+    "eventTags": [
+      {
+        "eventType": "高层变更",
+        "eventCompany": "阿里"
+      }
+    ]
+  },
+  {
+    "textId": "e37b56e981f72b77b4749480846f0dd9",
+    "eventTags": [
+      {
+        "eventType": "债务违约",
+        "eventCompany": "浦发"
+      },
+      {
+        "eventType": "公司退市",
+        "eventCompany": "长生生物"
+      }
+    ]
+  },
+  {
+    "textId": "7e8018d764e80aaede601e3de14dcc16",
+    "eventTags": [
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "忠旺"
+      },
+      {
+        "eventType": "在当地投资",
+        "eventCompany": "通用汽车"
+      }
+    ]
+  },
+  {
+    "textId": "d8e74537e89e4c27779623f103a7cada",
+    "eventTags": [
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "蚂蚁公司"
+      },
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "华宇软件"
+      }
+    ]
+  },
+  {
+    "textId": "8e9f4f088b5c17c7a0918dc2a6337cd2",
+    "eventTags": [
+      {
+        "eventType": "债务违约",
+        "eventCompany": "*ST康得"
+      },
+      {
+        "eventType": "资金紧张",
+        "eventCompany": "中州国际"
+      },
+      {
+        "eventType": "债务违约",
+        "eventCompany": "中州国际"
+      }
+    ]
+  },
+  {
+    "textId": "007d9ef65aa09aedbbaf12f65def894b",
+    "eventTags": [
+      {
+        "eventType": "责令改正",
+        "eventCompany": "谷歌"
+      },
+      {
+        "eventType": "责令改正",
+        "eventCompany": "脸书"
+      }
+    ]
+  },
+  {
+    "textId": "53653e5dfc113bede75e517429d010af",
+    "eventTags": []
+  },
+  {
+    "textId": "bdb026708edc2567720291245b6e5633",
+    "eventTags": [
+      {
+        "eventType": "外部信用评级下调",
+        "eventCompany": "恒大"
+      }
+    ]
+  },
+  {
+    "textId": "7052741ffb156e0642a3ce47a31b93a5",
+    "eventTags": [
+      {
+        "eventType": "债务违约",
+        "eventCompany": "易开出行"
+      }
+    ]
+  },
+  {
+    "textId": "cb9bb26f9eac542d13eb748aad4ece2b",
+    "eventTags": [
+      {
+        "eventType": "股票转让-股权转让",
+        "eventCompany": "京投发展"
+      },
+      {
+        "eventType": "股票转让-股权转让",
+        "eventCompany": "京投发展"
+      }
+    ]
+  },
+  {
+    "textId": "e3ac8a0c57cbee1a63fe5dc2ff9244cc",
+    "eventTags": [
+      {
+        "eventType": "交易异常",
+        "eventCompany": "南宁八菱科技股份有限公司"
+      }
+    ]
+  },
+  {
+    "textId": "e84ed59661f516aa42621346f2df4b38",
+    "eventTags": [
+      {
+        "eventType": "高层变更",
+        "eventCompany": "伯特利"
+      },
+      {
+        "eventType": "高层变更",
+        "eventCompany": "易点科技"
+      }
+    ]
+  },
+  {
+    "textId": "e7ba7f61aa4272ed6d381ba7f63cc191",
+    "eventTags": [
+      {
+        "eventType": "收购",
+        "eventCompany": "唯品会"
+      }
+    ]
+  },
+  {
+    "textId": "8df998d34ee62865556603f0fe157ddd",
+    "eventTags": [
+      {
+        "eventType": "合资",
+        "eventCompany": "瑞典斯堪的亚公共保险有限公司"
+      },
+      {
+        "eventType": "合资",
+        "eventCompany": "北京市国有资产经营有限责任公司"
+      }
+    ]
+  },
+  {
+    "textId": "36c37dcf79c0d66ee2dfd1ff0e5a3fb8",
+    "eventTags": [
+      {
+        "eventType": "业务/资产重组",
+        "eventCompany": "国泰集团"
+      }
+    ]
+  },
+  {
+    "textId": "a95e26558e364e986acc19c829e5cc91",
+    "eventTags": [
+      {
+        "eventType": "新增分支机构",
+        "eventCompany": "华远地产"
+      },
+      {
+        "eventType": "资产证券化融资",
+        "eventCompany": "华远地产"
+      }
+    ]
+  },
+  {
+    "textId": "9b996021f6444a648a566e31e54d46c6",
+    "eventTags": [
+      {
+        "eventType": "公布评级结果",
+        "eventCompany": "国盛证券"
+      },
+      {
+        "eventType": "公布评级结果",
+        "eventCompany": "拼多多"
+      }
+    ]
+  },
+  {
+    "textId": "5f3da9b8d758a8fd530829894140b185",
+    "eventTags": [
+      {
+        "eventType": "高层变更",
+        "eventCompany": "合筑设计"
+      }
+    ]
+  },
+  {
+    "textId": "76f31368637c41606dacd700c79ec901",
+    "eventTags": [
+      {
+        "eventType": "业务/资产重组",
+        "eventCompany": "河北衡水老白干酒业股份有限公司"
+      },
+      {
+        "eventType": "发行债券",
+        "eventCompany": "河北衡水老白干酒业股份有限公司"
+      }
+    ]
+  },
+  {
+    "textId": "00a46b2d03f1e7add505e1a9548784e3",
+    "eventTags": [
+      {
+        "eventType": "监管入驻",
+        "eventCompany": "海盛制药"
+      }
+    ]
+  },
+  {
+    "textId": "6153e6cfb0a96f3446dca7c66bd24dcc",
+    "eventTags": [
+      {
+        "eventType": "公司权益分派",
+        "eventCompany": "恒源食品"
+      }
+    ]
+  },
+  {
+    "textId": "88454ba832d9fa8fcdc630e271ebdb60",
+    "eventTags": [
+      {
+        "eventType": "在当地撤资",
+        "eventCompany": "英国石油公司"
+      }
+    ]
+  },
+  {
+    "textId": "91d473cd4c1dbeaafbf299ffad2c27ad",
+    "eventTags": [
+      {
+        "eventType": "重大赔付",
+        "eventCompany": "中国平安财产保险股份有限公司北京分公司"
+      }
+    ]
+  },
+  {
+    "textId": "e541825d1707afcd3ea81855072d5dd0",
+    "eventTags": []
+  },
+  {
+    "textId": "bb4168e9b886dec8b7ecc2255f6aa4a9",
+    "eventTags": [
+      {
+        "eventType": "内幕交易",
+        "eventCompany": "康美药业"
+      }
+    ]
+  },
+  {
+    "textId": "f3d07aaefc3be25d5de22e6500f6b11a",
+    "eventTags": [
+      {
+        "eventType": "引入新股东",
+        "eventCompany": "格力电器"
+      },
+      {
+        "eventType": "引入战略投资者",
+        "eventCompany": "格力电器"
+      }
+    ]
+  },
+  {
+    "textId": "ade5578a8d0ccb7810ef4b766e8b941f",
+    "eventTags": [
+      {
+        "eventType": "违规催收",
+        "eventCompany": "拍拍贷"
+      }
+    ]
+  },
+  {
+    "textId": "2bd61af3a1c8d186491d357a3c9ec483",
+    "eventTags": [
+      {
+        "eventType": "暂停上市",
+        "eventCompany": "皓腾牧业"
+      },
+      {
+        "eventType": "承担赔偿责任",
+        "eventCompany": "暴风影音"
+      },
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "电信"
+      },
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "亿联网络"
+      }
+    ]
+  },
+  {
+    "textId": "b5ad03487018c23395b667bbdf9c72b2",
+    "eventTags": [
+      {
+        "eventType": "员工罢工示威",
+        "eventCompany": "富士康巴西厂"
+      }
+    ]
+  },
+  {
+    "textId": "c700f6319187c526555fece4da38021f",
+    "eventTags": [
+      {
+        "eventType": "承担赔偿责任",
+        "eventCompany": "申通快递"
+      }
+    ]
+  },
+  {
+    "textId": "e4c15664cea0029116a52bdf7a7ba4c1",
+    "eventTags": [
+      {
+        "eventType": "提供担保",
+        "eventCompany": "我爱我家"
+      }
+    ]
+  },
+  {
+    "textId": "a687301a734ba0f385a98f657dc724a0",
+    "eventTags": [
+      {
+        "eventType": "外部信用评级下调",
+        "eventCompany": "洲际油气股份有限公司"
+      }
+    ]
+  },
+  {
+    "textId": "e36c417bb895a4f467ac5aa1ea4e1b0e",
+    "eventTags": [
+      {
+        "eventType": "偷税漏税",
+        "eventCompany": "浙江神太太阳能股份有限公司"
+      }
+    ]
+  },
+  {
+    "textId": "96de9d17fa76e3a811a54a89257e5ac3",
+    "eventTags": [
+      {
+        "eventType": "高层失联/死亡",
+        "eventCompany": "宁德时代"
+      }
+    ]
+  },
+  {
+    "textId": "e3eb18e95bb6c31a671563f4a632b87a",
+    "eventTags": [
+      {
+        "eventType": "更换基金经理",
+        "eventCompany": "天弘基金管理有限公司"
+      }
+    ]
+  },
+  {
+    "textId": "287617bb902bfb0a290b6c3f2c80aecf",
+    "eventTags": []
+  },
+  {
+    "textId": "cc709e2d519c914c7e583b2367ad61b1",
+    "eventTags": [
+      {
+        "eventType": "吊销业务许可或执照",
+        "eventCompany": "青岛振华"
+      }
+    ]
+  },
+  {
+    "textId": "e0f05184ea88de2760413b7c458640c9",
+    "eventTags": [
+      {
+        "eventType": "高层失联/死亡",
+        "eventCompany": "先锋集团"
+      },
+      {
+        "eventType": "收购",
+        "eventCompany": "特斯拉"
+      },
+      {
+        "eventType": "实际控制人失联/死亡",
+        "eventCompany": "网信集团"
+      }
+    ]
+  },
+  {
+    "textId": "93fa9b4463b63839f4dccd84896c79fa",
+    "eventTags": [
+      {
+        "eventType": "业务/资产重组",
+        "eventCompany": "广州市浪奇实业股份有限公司"
+      }
+    ]
+  },
+  {
+    "textId": "b4fb13ad49a715b9c790fa259d7eb4b1",
+    "eventTags": [
+      {
+        "eventType": "扰乱市场秩序",
+        "eventCompany": "亚马逊"
+      }
+    ]
+  },
+  {
+    "textId": "55e2958e60d1f4d2eeddfd5714c21b70",
+    "eventTags": [
+      {
+        "eventType": "债务违约",
+        "eventCompany": "巨财网"
+      }
+    ]
+  },
+  {
+    "textId": "87654fa551e2ece92addbd81a9235adc",
+    "eventTags": [
+      {
+        "eventType": "重大资产损失",
+        "eventCompany": "漳州发展"
+      },
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "乐车邦"
+      },
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "法雷奥"
+      }
+    ]
+  },
+  {
+    "textId": "114eca2130cae94c1c44231af4054247",
+    "eventTags": [
+      {
+        "eventType": "实际控制人变更",
+        "eventCompany": "跨境通宝电子商务股份有限公司"
+      },
+      {
+        "eventType": "实际控制人变更",
+        "eventCompany": "棕榈生态城镇发展股份有限公司"
+      }
+    ]
+  },
+  {
+    "textId": "0b07ad7d15fd338d2d201c3d4b0e00ca",
+    "eventTags": [
+      {
+        "eventType": "外部信用评级上调",
+        "eventCompany": "鹏鼎控股"
+      }
+    ]
+  },
+  {
+    "textId": "baa397abafa7abf8240b7920d5ad2d78",
+    "eventTags": []
+  },
+  {
+    "textId": "6fbcebce7c86e14d70ccabc3fe7c429f",
+    "eventTags": [
+      {
+        "eventType": "股票转让-股权转让",
+        "eventCompany": "棕榈生态城镇发展股份有限公司"
+      },
+      {
+        "eventType": "股票转让-股权受让",
+        "eventCompany": "浙江一桐辉瑞股权投资有限公司"
+      }
+    ]
+  },
+  {
+    "textId": "418166279de7c0e8e74b92ed6907da9e",
+    "eventTags": [
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "小米"
+      },
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "联想"
+      },
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "OPPO"
+      },
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "vivo"
+      },
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "美国高通"
+      }
+    ]
+  },
+  {
+    "textId": "04028f0d88f21c6e4f7c056cb6c50122",
+    "eventTags": [
+      {
+        "eventType": "当地招募员工",
+        "eventCompany": "中国建筑一局(集团)有限公司"
+      }
+    ]
+  },
+  {
+    "textId": "8376281ff9e84fa44706face6cd64128",
+    "eventTags": [
+      {
+        "eventType": "高层变更",
+        "eventCompany": "方正科技集团股份有限公司"
+      }
+    ]
+  },
+  {
+    "textId": "fd6120bfa95a7148f87ee8290e1f94ab",
+    "eventTags": [
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "兆易创新"
+      }
+    ]
+  },
+  {
+    "textId": "d360f9cde6142c5906f384d2da492087",
+    "eventTags": [
+      {
+        "eventType": "责令改正",
+        "eventCompany": "蚂蚁基金"
+      }
+    ]
+  },
+  {
+    "textId": "9a97cf0f5a467ad352b308ba6eed05eb",
+    "eventTags": [
+      {
+        "eventType": "当地招募员工",
+        "eventCompany": "南阳电信"
+      }
+    ]
+  }
+]

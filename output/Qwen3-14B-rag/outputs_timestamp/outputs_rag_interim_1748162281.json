@@ -1,0 +1,94 @@
+[
+  {
+    "textId": "93cd693f74fe0bd95af7664fa22ed8b3",
+    "eventTags": [
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "美国航空"
+      },
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "南航"
+      }
+    ]
+  },
+  {
+    "textId": "1cf45117096d35a3045581120e7f6c82",
+    "eventTags": [
+      {
+        "eventType": "财务信息造假",
+        "eventCompany": "鸿星尔克"
+      }
+    ]
+  },
+  {
+    "textId": "239d28c1fe6e2b595e5299e31a5a30e1",
+    "eventTags": [
+      {
+        "eventType": "发行债券",
+        "eventCompany": "游族网络"
+      }
+    ]
+  },
+  {
+    "textId": "b938ed2af2e6e08b69966a6fb359ec78",
+    "eventTags": [
+      {
+        "eventType": "高层变更",
+        "eventCompany": "厦门紫光学大股份有限公司"
+      }
+    ]
+  },
+  {
+    "textId": "2904df50e19f5fa47c475865f7ea5751",
+    "eventTags": [
+      {
+        "eventType": "财务信息造假",
+        "eventCompany": "田中精机"
+      }
+    ]
+  },
+  {
+    "textId": "022560016bcd6b58677947d6e8ad88c5",
+    "eventTags": []
+  },
+  {
+    "textId": "51ed9ea027e2f1a59fa1f910f81999df",
+    "eventTags": []
+  },
+  {
+    "textId": "3de45ab1404cf098be31ee46490dccf8",
+    "eventTags": [
+      {
+        "eventType": "高层变更",
+        "eventCompany": "中投公司"
+      }
+    ]
+  },
+  {
+    "textId": "58558329c5aae27486ff3ecadb8c0007",
+    "eventTags": [
+      {
+        "eventType": "高层变更",
+        "eventCompany": "阿里"
+      },
+      {
+        "eventType": "高层变更",
+        "eventCompanys": "阿里"
+      },
+      {
+        "eventType": "上市",
+        "eventCompanies": ""
+      }
+    ]
+  },
+  {
+    "textId": "e37b56e981f72b77b4749480846f0dd9",
+    "eventTags": [
+      {
+        "eventType": "公司退市",
+        "eventCompany": "长生生物"
+      }
+    ]
+  }
+]

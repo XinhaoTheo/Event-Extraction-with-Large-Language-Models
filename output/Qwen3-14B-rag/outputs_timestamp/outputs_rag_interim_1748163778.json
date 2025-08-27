@@ -1,0 +1,164 @@
+[
+  {
+    "textId": "93cd693f74fe0bd95af7664fa22ed8b3",
+    "eventTags": [
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "美国航空"
+      },
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "南航"
+      }
+    ]
+  },
+  {
+    "textId": "1cf45117096d35a3045581120e7f6c82",
+    "eventTags": [
+      {
+        "eventType": "财务信息造假",
+        "eventCompany": "鸿星尔克"
+      }
+    ]
+  },
+  {
+    "textId": "239d28c1fe6e2b595e5299e31a5a30e1",
+    "eventTags": [
+      {
+        "eventType": "发行债券",
+        "eventCompany": "游族网络"
+      }
+    ]
+  },
+  {
+    "textId": "b938ed2af2e6e08b69966a6fb359ec78",
+    "eventTags": [
+      {
+        "eventType": "高层变更",
+        "eventCompany": "厦门紫光学大股份有限公司"
+      }
+    ]
+  },
+  {
+    "textId": "2904df50e19f5fa47c475865f7ea5751",
+    "eventTags": [
+      {
+        "eventType": "财务信息造假",
+        "eventCompany": "田中精机"
+      }
+    ]
+  },
+  {
+    "textId": "022560016bcd6b58677947d6e8ad88c5",
+    "eventTags": []
+  },
+  {
+    "textId": "51ed9ea027e2f1a59fa1f910f81999df",
+    "eventTags": []
+  },
+  {
+    "textId": "3de45ab1404cf098be31ee46490dccf8",
+    "eventTags": [
+      {
+        "eventType": "高层变更",
+        "eventCompany": "中投公司"
+      }
+    ]
+  },
+  {
+    "textId": "58558329c5aae27486ff3ecadb8c0007",
+    "eventTags": [
+      {
+        "eventType": "高层变更",
+        "eventCompany": "阿里"
+      },
+      {
+        "eventType": "高层变更",
+        "eventCompanys": "阿里"
+      },
+      {
+        "eventType": "上市",
+        "eventCompanies": ""
+      }
+    ]
+  },
+  {
+    "textId": "e37b56e981f72b77b4749480846f0dd9",
+    "eventTags": [
+      {
+        "eventType": "公司退市",
+        "eventCompany": "长生生物"
+      }
+    ]
+  },
+  {
+    "textId": "7e8018d764e80aaede601e3de14dcc16",
+    "eventTags": [
+      {
+        "eventType": "与其他机构合作",
+        "eventCompany": "忠旺"
+      }
+    ]
+  },
+  {
+    "textId": "d8e74537e89e4c27779623f103a7cada",
+    "eventTags": []
+  },
+  {
+    "textId": "8e9f4f088b5c17c7a0918dc2a6337cd2",
+    "eventTags": []
+  },
+  {
+    "textId": "007d9ef65aa09aedbbaf12f65def894b",
+    "eventTags": [
+      {
+        "eventType": "责令改正",
+        "eventCompany": "谷歌"
+      }
+    ]
+  },
+  {
+    "textId": "53653e5dfc113bede75e517429d010af",
+    "eventTags": []
+  },
+  {
+    "textId": "bdb026708edc2567720291245b6e5633",
+    "eventTags": [
+      {
+        "eventType": "外部信用评级下调",
+        "eventCompany": "恒大"
+      }
+    ]
+  },
+  {
+    "textId": "7052741ffb156e0642a3ce47a31b93a5",
+    "eventTags": [
+      {
+        "eventType": "债务违约",
+        "eventCompany": "易开出行"
+      }
+    ]
+  },
+  {
+    "textId": "cb9bb26f9eac542d13eb748aad4ece2b",
+    "eventTags": [
+      {
+        "eventType": "股票转让-股权转让",
+        "eventCompany": "京投发展"
+      }
+    ]
+  },
+  {
+    "textId": "e3ac8a0c57cbee1a63fe5dc2ff9244cc",
+    "eventTags": []
+  },
+  {
+    "textId": "e84ed59661f516aa42621346f2df4b38",
+    "eventTags": [
+      {
+        "eventType": "高层变更",
+        "eventCompany": "伯特利"
+      }
+    ]
+  }
+]

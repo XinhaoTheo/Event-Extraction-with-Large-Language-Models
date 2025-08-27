@@ -1,0 +1,42 @@
+[
+  {
+    "index": 93,
+    "text_id": "fa571631bb4dd4bcea406f90c781db3e",
+    "error": "('债务违约', '紫光集团')"
+  },
+  {
+    "index": 98,
+    "text_id": "7788c8605fe435cdb6c26cae47b4d7b4",
+    "error": "('承担赔偿责任', '康达尔')"
+  },
+  {
+    "index": 133,
+    "text_id": "7d0016b5fb048c355ab1781da33e172d",
+    "error": "('产品亏损', '药都农商行')"
+  },
+  {
+    "index": 156,
+    "text_id": "cf192498d0e509ab1f330f5bafae3181",
+    "error": "('第一大股东变化', '步森股份')"
+  },
+  {
+    "index": 179,
+    "text_id": "a0e34f1d1470947682b60db1baea8f67",
+    "error": "('债务违约', '中国奥园')"
+  },
+  {
+    "index": 200,
+    "text_id": "80a074d8a58e9e5b1430fc21835dc367",
+    "error": "('经营亏损', 'Tri拓利')"
+  },
+  {
+    "index": 212,
+    "text_id": "68594c64024d6c4c1b36885c3d5ebbf8",
+    "error": "('基层员工流失', '海尔')"
+  },
+  {
+    "index": 227,
+    "text_id": "473eadc984f6e4becf323860b2c3cde0",
+    "error": "('行政处分', '招商银行')"
+  }
+]
